@@ -1,0 +1,5 @@
+# Container docker
+docker run --name studydb -p 5432:5432 -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=studys postgres:18
+
+# page admin4
+docker run --name pgadmin4 -p 15432:80 -e PGADMIN_DEFAULT_EMAIL=admin15432@gmail.com -e PGADMIN_DEFAULT_PASSWORD=admin15432 dpage/pgadmin4:9.14.0
